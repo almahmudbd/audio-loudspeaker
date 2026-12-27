@@ -1,0 +1,31 @@
+
+AGENT.md
+CLAUDE.md
+.agent-mem/
+
+# Auto-generated agent rules (personalized per developer)
+.brainsync/agent-rules.md
+
+# Auto-generated AI agent exclusions
+.cursorrules
+.clineRules
+.windsurfrules
+.gemini/
+.cline/
+.agent/
+.agents/
+.cursor/
+.brainsync/
+.kiro/
+.vscode/
+
+# Build & Python artifacts
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local MCP config
+.mcp.json
+.mcp.json.bak
